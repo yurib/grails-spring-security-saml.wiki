@@ -46,7 +46,9 @@ Simplify: Use multi-stage pipeline:
 >Will produce final answer: explanation and full yaml.
 >
 >Now craft final response.
+
 </think>
+
 Below is a **complete, Terraform‑free Azure DevOps multi‑stage pipeline** that does exactly what you asked for:
 
 | What it does | When it runs |
