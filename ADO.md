@@ -1,3 +1,5 @@
+How complex would be use Azure DevOps "preview environment" instead temp deploymnet?
+
 ## TL;DR  
 You can replace the **hand‑crafted temporary RG + Web‑App** that we built with an **Azure DevOps *Preview Environment***.  
 The idea is the same – a brand‑new Azure resource (usually an **App Service**) is created for every pull‑request, the same Docker image is deployed to it, and the environment is automatically torn‑down when the PR is closed.  
